@@ -6,19 +6,21 @@ Jakarta, Indonesia  |  nadiafarahdhiba@gmail.com  |  https://www.linkedin.com/in
 
 ## Professional Summary
 
-Senior Software QA Engineer with 8+ years testing mobile applications, web platforms, and APIs in logistics and e-commerce, with multi-country squads in Indonesia, Malaysia, Philippines, Singapore, Thailand, and Vietnam. Designs test strategy, test plans, and test cases in manual and Gherkin formats, and runs functional, regression, smoke, and user acceptance testing. Partners with automation engineers on suite execution and failure triage in Python, Playwright, Karate, and Maestro. Sets shared QA workflows and owns release sign-off across logistics, e-commerce, and partnership products.
+Senior Software QA Engineer with 8+ years testing mobile applications, web platforms, and APIs in logistics and e-commerce, with multi-country squads in Indonesia, Malaysia, Philippines, Singapore, Thailand, and Vietnam. Designs test strategy, test plans, and test cases in manual and Gherkin formats, and runs functional, regression, smoke, and user acceptance testing. Partners with automation engineers on suite execution and failure triage, and contributes to test migration work in Python, Playwright, Karate, and Maestro. Sets shared QA workflows and owns release sign-off across logistics, e-commerce, and partnership products.
 
 ## Technical Proficiencies
 
-**Testing:** Manual testing (mobile, web, API), end-to-end testing, functional testing, regression testing, smoke and sanity testing, user acceptance testing (UAT), exploratory UX testing, positive and negative path testing, test strategy, test plans, test case design, Gherkin
+**Test approach and levels:** Manual testing (mobile, web, API), automation testing, functional testing, regression testing, smoke and sanity testing, end-to-end testing, user acceptance testing (UAT), exploratory UX testing, positive and negative path testing
 
-**Automation support:** Python, Playwright, Karate, Maestro, Testsaurus; CI/CD execution and build monitoring in Bamboo; GitHub; Bitbucket; IntelliJ
+**Test design and documentation:** Test strategy, test plans, test case design, Gherkin, test reporting, release sign-off
+
+**Automation and CI/CD:** Python, Playwright, Karate, Maestro, Testsaurus; CI/CD execution and build monitoring in Bamboo; GitHub; Bitbucket; IntelliJ
 
 **API, data, and monitoring:** REST API testing, Postman, Apidog, cURL, SQL, MySQL, TiDB, DBeaver, Kibana, Grafana, Metabase
 
-**Test management:** Jira, Confluence, Cucumber Studio, AI-assisted QA documentation
+**Test and defect management:** Jira (defect tracking and triage), Confluence, Cucumber Studio, AI-assisted QA documentation
 
-**Devices:** Smartphone Test Farm (STF)
+**Devices and environments:** Smartphone Test Farm (STF)
 
 **Ways of working:** Agile, Scrum, SDLC
 
@@ -28,11 +30,13 @@ Senior Software QA Engineer with 8+ years testing mobile applications, web platf
 
 **Senior Software Tester — Ninja Van**  |  Feb 2023 – Present
 
-- Contribute to manual and regression testing for First Mile, Last Mile, PUDO, and Ninja Mart across mobile, web, and API, in QA and production. Testing-efficiency ratings: First Mile 5.0 of 5.0, Last Mile 5.0 of 5.0, and PUDO 4.85 of 5.0. Tech delivery quality: 96.3%.
+- Contribute to manual, functional, and regression testing for First Mile, Last Mile, PUDO, and Ninja Mart across mobile, web, and API, in QA and production.
 - Serve as QA PIC for First Mile, and also handle QA for Last Mile, PUDO, and Ninja Mart. Coordinate sprint task distribution and onboard new testers on QA workflows and product architecture.
-- Triage operations tech-support tickets with regional squads in Indonesia, Malaysia, the Philippines, Singapore, Thailand, and Vietnam. With automation engineers, investigate failed regression runs and execute in-sprint tickets that already have suite coverage.
-- Scope QA for regional initiatives by setting process flows, validating corner cases early, and checking release risks. Lead scenario reduction and reprioritization for First Mile, Last Mile, and PUDO, monitored in Metabase.
-- Use AI-assisted tools for task tracking, scenario-data queries, daily QA documentation, and Python and Testsaurus migration work shared with the automation group.
+- Investigate and fix failed regression runs with automation engineers, unblocking in-sprint tickets that already have suite coverage.
+- Migrate automated test cases from Java to Python with Playwright and mobile test automation from Appium to Maestro, including Testsaurus migration work. Use AI-assisted tools for task tracking, scenario-data queries, daily QA documentation, and to speed up migration work.
+- Migrate test scenarios from Cucumber Studio and test runs from Bamboo into the internal test management platform, using AI assistance for both.
+- Scope QA for regional initiatives by setting process flows, validating corner cases early, and checking release risks. Build Metabase queries and dashboards to monitor test case optimization, guiding scenario reduction and reprioritization for First Mile, Last Mile, and PUDO.
+- Triage operations tech-support tickets with regional squads in Indonesia, Malaysia, Philippines, Singapore, Thailand, and Vietnam.
 
 **QA Engineer — PT. Astro Technologies Indonesia**  |  Sep 2022 – Jan 2023
 
